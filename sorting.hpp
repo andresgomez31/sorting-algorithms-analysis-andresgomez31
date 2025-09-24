@@ -167,8 +167,9 @@ void bucketSort(std::vector<T>& arr) {
     std::vector<std::vector<T>> buckets(n);
 
     for (int i = 0; i < n; i++) {
-        int idx = (arr[i] * n) / (maxVal + 1); // scale to bucket
-        buckets[idx].push_back(arr[i]);
+        int idx = (arr[i] * n) / (maxVal + 1);
+	if (idx >= n) idx = n - 1;
+	buckets[idx].push_back(arr[i]);
     }
 
     for (auto& bucket : buckets) {

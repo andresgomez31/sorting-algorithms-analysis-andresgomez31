@@ -21,7 +21,7 @@ int main(int argc, char **argv) {
 
     // Generate our randomly unsorded integers array
     for (int i = 0; i < 1000; i++)
-      arr.push_back(generateRandomInt(0, 10000000));
+      arr.push_back(generateRandomInt(0, 100));
     
     std::cout << "Hello from main!" << std::endl;
     startProfiling(); // Call a function from profiler.cpp
