@@ -1,5 +1,4 @@
 #include <iostream>
-#include "sorting.h"
 #include <algorithm>
 
 template <typename T>

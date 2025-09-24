@@ -2,8 +2,9 @@
 #include <cstdlib> // For rand(), srand()
 #include <ctime>   // For time()
 #include <string.h>
-#include "profiler.h"
-#include "sorting.h"
+#include <vector>
+#include "profiler.hpp"
+#include "sorting.hpp"
 
 int generateRandomInt(int min, int max) {
     // Seed the random number generator only once
@@ -19,7 +20,7 @@ int main(int argc, char **argv) {
     std::vector<int> arr;
 
     // Generate our randomly unsorded integers array
-    for (int i = 0; i < 10000000; i++)
+    for (int i = 0; i < 1000; i++)
       arr.push_back(generateRandomInt(0, 10000000));
     
     std::cout << "Hello from main!" << std::endl;
