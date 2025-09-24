@@ -58,9 +58,29 @@ Alongside the `profiler` output, the sorting algorithm should be displayed. Belo
 
 ## Conclusions
 
-_YOUR CONCLUSIONS MUST BE HERE_
 
-_Feel free to type as much as possible, add diagrams, graphs, code snippets and what ever makes your conclusions more clear_
+The algorithms implemented are all different but have the same purpose, **sorting**. As the data increases, an efficient sorting algorithm is needed in order to reach the goal in less time. 
+
+For this, we are comparing the results between 7 different algorithms:
+
+
+| Algorithm      | Best Case     | Average Case   | Worst Case     | Space Complexity |
+|----------------|--------------|----------------|----------------|------------------|
+| Bubble Sort    | O(n)         | O(n²)          | O(n²)          | O(1)             |
+| Selection Sort | O(n²)        | O(n²)          | O(n²)          | O(1)             |
+| Insertion Sort | O(n)         | O(n²)          | O(n²)          | O(1)             |
+| Merge Sort     | O(n log n)   | O(n log n)     | O(n log n)     | O(n)             |
+| Quick Sort     | O(n log n)   | O(n log n)     | O(n²)          | O(log n)         |
+| Shell Sort     | O(n log n)   | O(n^(3/2))\*   | O(n²)          | O(1)             |
+| Heap Sort      | O(n log n)   | O(n log n)     | O(n log n)     | O(1)             |
+| Bucket Sort    | O(n + k)     | O(n + k)       | O(n²)          | O(n + k)         |
+
+\* Average case for Shell Sort depends on the gap sequence. With the best sequences, it's close to O(n log n).
+
+Where there's no exactly a winner in terms of efficiency, because we are not considering how the data is stored or maybe the actual solution approach. 
+
+The great majority of the compared algorithms have _n²_ time complexity, when some of them have _n log n_, which would be the best for very large datasets. 
+However, in the best case, the most simple algorithms are the most efficient, because with only **one** cycle, it can verify if the array is sorted. Anyways, this can be implemented easily on the others algorithms, but would take O(x + n) where _x_ is the actual time of the algorithm. 
 
 
 ## Grading Policy
