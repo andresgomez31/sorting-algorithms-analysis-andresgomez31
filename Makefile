@@ -8,7 +8,7 @@ CXXFLAGS = -Wall -Wextra -std=c++17 -g # -g for debugging info
 TARGET = main
 
 # Define source files
-SOURCES = main.cpp 
+SOURCES = main.cpp profiler.cpp
 
 # Automatically generate object file names from source files
 OBJECTS = $(SOURCES:.cpp=.o)

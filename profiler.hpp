@@ -1,16 +1,15 @@
-#include <iostream>
-#include <chrono>
+#ifndef PROFILER_HPP
+#define PROFILER_HPP
 
-// Global variables for profiling (simplified example)
-static auto startTime = std::chrono::high_resolution_clock::now();
+#include <cstddef>
+#include <cstdint>
 
-void startProfiling() {
-    startTime = std::chrono::high_resolution_clock::now();
-    std::cout << "Profiling started." << std::endl;
-}
+void startProfiling();
+void stopProfiling();
 
-void stopProfiling() {
-    auto endTime = std::chrono::high_resolution_clock::now();
-    auto duration = std::chrono::duration_cast<std::chrono::nanoseconds>(endTime - startTime);
-    std::cout << "Profiling stopped. Duration: " << duration.count() << " nanoseconds." << std::endl;
-}
+// New getters
+long long getExecutionTime();   // nanoseconds
+std::size_t getMemoryUsage();   // bytes (or fake value if you don’t measure memory yet)
+
+#endif
+
